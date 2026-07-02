@@ -1,0 +1,90 @@
+ /* General Page Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f9;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Task Sections */
+.task-section {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+/* Buttons */
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+    transform: scale(1.03);
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Image Fix (IMPORTANT - prevents overflow) */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 8px;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background-color: #222;
+    color: #eee;
+}
+
+.dark-mode .task-section {
+    background-color: #333;
+    color: #eee;
+    box-shadow: 0 2px 4px rgba(255,255,255,0.1);
+}
+
+/* Box Styling */
+.box {
+    width: 200px;
+    height: 100px;
+    background-color: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15px;
+    border: 2px solid #aaa;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+}
+
+/* Hover Highlight Effect */
+.highlight {
+    background-color: #ffeb3b;
+    border-color: #fbc02d;
+    transform: scale(1.05);
+}
